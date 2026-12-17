@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Sukesh P – Electrical & Electronics Engineering</title>
+<meta name="description" content="Personal portfolio of Sukesh P, an electrical and electronics engineering student at Sri Eshwar College of Engineering.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#e2d6fa;--surface:#d3c3f5;--ink:#1d1038;--muted:#5d4a85;--line:#b9a5e4;--volt:#4a1fc4;--amp:#d9820b;
+--display:'Bricolage Grotesque','Segoe UI',Arial,sans-serif;--body:'IBM Plex Sans','Segoe UI',Arial,sans-serif;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1a0f33;--surface:#251648;--ink:#f0eafc;--muted:#b5a6d9;--line:#3b2a66;--volt:#a98bff;--amp:#f2b04a}}
+:root[data-theme="dark"]{--bg:#1a0f33;--surface:#251648;--ink:#f0eafc;--muted:#b5a6d9;--line:#3b2a66;--volt:#a98bff;--amp:#f2b04a}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.65 var(--body);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--volt);outline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 28px}
+header{display:flex;justify-content:space-between;align-items:center;padding:26px 0}
+.logo{font:800 20px var(--display);text-decoration:none}
+nav a{margin-left:26px;text-decoration:none;color:var(--muted);font-size:15px;transition:color .2s}
+nav a:hover{color:var(--ink)}
+.hero{display:grid;grid-template-columns:1.05fr 1fr;gap:56px;align-items:center;padding:56px 0 88px}
+h1{font:800 clamp(46px,7.4vw,88px)/.98 var(--display);letter-spacing:-.03em;margin:0 0 22px}
+.lead{font-size:20px;color:var(--muted);max-width:30em;margin:0 0 30px}
+.btns{display:flex;gap:14px;flex-wrap:wrap}
+.btn{display:inline-block;padding:13px 24px;border-radius:999px;font-weight:500;text-decoration:none;border:1.5px solid var(--ink);transition:transform .2s,background .2s,color .2s}
+.btn.main{background:var(--ink);color:var(--bg)}
+.btn:hover{transform:translateY(-2px)}
+.btn:not(.main):hover{background:var(--ink);color:var(--bg)}
+.scope{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:20px}
+.scope canvas{width:100%;height:230px;display:block}
+.scope h2{font:700 17px var(--display);margin:0 0 4px}
+.scope p{margin:0 0 10px;font-size:14px;color:var(--muted)}
+.ctrl{display:flex;align-items:center;gap:14px;margin-top:10px;font-size:14px}
+.ctrl input{flex:1;accent-color:var(--volt)}
+.read{display:flex;gap:22px;margin-top:12px;font-size:14px;color:var(--muted)}
+.read b{font:700 22px var(--display);color:var(--ink);display:block}
+.key i{display:inline-block;width:18px;height:3px;border-radius:2px;margin-right:6px;vertical-align:middle}
+section{padding:72px 0;border-top:1px solid var(--line)}
+h2.t{font:700 clamp(30px,4vw,44px)/1.1 var(--display);letter-spacing:-.02em;margin:0 0 40px}
+.proj{display:grid;grid-template-columns:110px 1fr;gap:12px 32px;padding:34px 0;border-bottom:1px solid var(--line)}
+.proj:first-of-type{padding-top:0}
+.yr{color:var(--muted);font-size:15px;padding-top:6px}
+.proj h3{font:700 27px/1.2 var(--display);margin:0 0 10px;letter-spacing:-.01em}
+.proj p{margin:0 0 14px;max-width:62ch;color:var(--muted)}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tags span{font-size:13.5px;padding:3px 12px;border-radius:999px;background:var(--surface);border:1px solid var(--line)}
+.proj.feat h3{color:var(--volt)}
+dl{margin:0}
+.row{display:grid;grid-template-columns:200px 1fr;gap:8px 32px;padding:18px 0;border-bottom:1px solid var(--line)}
+dt{font:700 18px var(--display)}
+dd{margin:0;color:var(--muted)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+ul{list-style:none;margin:0;padding:0}
+li{display:flex;justify-content:space-between;gap:16px;padding:13px 0;border-bottom:1px solid var(--line)}
+li small{color:var(--muted);font-size:14px;white-space:nowrap}
+.contact{font:700 clamp(24px,4.4vw,46px)/1.2 var(--display);letter-spacing:-.02em;word-break:break-word}
+.contact a{text-decoration:none;border-bottom:3px solid var(--amp);transition:color .2s}
+.contact a:hover{color:var(--volt)}
+.tg{margin-left:22px;width:38px;height:38px;border-radius:50%;border:1.5px solid var(--line);background:var(--surface);color:var(--ink);font-size:18px;cursor:pointer;vertical-align:middle;transition:transform .35s,border-color .2s}
+.tg:hover{transform:rotate(180deg);border-color:var(--ink)}
+nav a.on{color:var(--ink);box-shadow:0 2px 0 var(--amp)}
+button.btn{font:500 17px var(--body);cursor:pointer;color:var(--ink);background:transparent}
+button.btn.main{color:var(--bg);background:var(--ink)}
+header{position:relative;z-index:5}
+footer{padding:34px 0 48px;color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
+@media (max-width:820px){.hero,.two{grid-template-columns:1fr;gap:40px}.proj,.row{grid-template-columns:1fr}nav a{margin-left:16px}}
+#bg{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none;opacity:.55}
+#bar{position:fixed;top:0;left:0;height:4px;width:0;background:linear-gradient(90deg,var(--volt),var(--amp));z-index:50}
+h1.big{font-size:clamp(64px,16vw,210px);line-height:.88;letter-spacing:-.045em;margin:34px 0 8px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.stat{padding:34px 0 30px;border-right:1px solid var(--line);padding-left:26px}
+.stat:first-child{padding-left:0}.stat:last-child{border-right:0}
+.stat b{display:block;font:800 clamp(38px,6vw,74px)/1 var(--display);letter-spacing:-.03em}
+.stat span{color:var(--muted);font-size:15px}
+.tick{overflow:hidden;padding:26px 0;border-bottom:1px solid var(--line);white-space:nowrap}
+.tick div{display:inline-block;animation:slide 34s linear infinite}
+.tick span{font:700 clamp(26px,4vw,46px) var(--display);margin-right:44px;color:var(--muted)}
+.tick span:nth-child(3n){color:var(--volt)}.tick span:nth-child(3n+1){color:var(--ink)}
+@keyframes slide{to{transform:translateX(-50%)}}
+.proj{transition:padding-left .3s}.proj:hover{padding-left:14px}
+@media (max-width:820px){.stats{grid-template-columns:1fr 1fr}.stat{padding-left:0;border-bottom:1px solid var(--line)}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}.tick div{animation:none}}
+</style>
+</head>
+<body>
+<div id="bar"></div><canvas id="bg" aria-hidden="true"></canvas>
+<div class="wrap">
+<header><a class="logo" href="#top">Sukesh P</a>
+<nav><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#learning">Learning</a><a href="#contact">Contact</a><button id="tg" class="tg" type="button" aria-label="Switch between light and dark theme">◐</button></nav></header>
+
+<main id="top">
+<h1 class="big">Sukesh P</h1>
+<div class="hero">
+<div>
+<p class="lead">Electrical and Electronics Engineering student at Sri Eshwar College of Engineering. I build power systems projects and the software around them.</p>
+<div class="btns"><a class="btn main" href="#projects">See my projects</a><a class="btn" href="#contact">Get in touch</a></div>
+</div>
+<div class="scope">
+<h2>Power factor, live</h2>
+<p>Add capacitor steps and watch current line up with voltage, as in my APFC project.</p>
+<canvas id="c" aria-label="Voltage and current waveforms"></canvas>
+<div class="ctrl"><label for="s">Capacitor steps</label><input id="s" type="range" min="0" max="4" step="1" value="0"><span id="sv">0</span></div>
+<div class="read"><div><b id="pf">0.50</b>power factor</div><div><b id="ph">60°</b>phase angle</div>
+<div class="key"><span><i style="background:var(--volt)"></i>Voltage</span><br><span><i style="background:var(--amp)"></i>Current</span></div></div>
+</div>
+</div>
+
+<div class="stats">
+<div class="stat"><b data-n="3">0</b><span>Projects built</span></div>
+<div class="stat"><b data-n="350" data-p="+">0</b><span>SkillRack problems</span></div>
+<div class="stat"><b data-n="6">0</b><span>Certifications</span></div>
+<div class="stat"><b data-n="2028">0</b><span>Graduating</span></div>
+</div>
+<div class="tick" aria-hidden="true"><div><span>MATLAB</span><span>Simulink</span><span>Proteus</span><span>Multisim</span><span>Xilinx ISE</span><span>GX Works2</span><span>GT Designer3</span><span>Python</span><span>C++</span><span>Java</span><span>SQL</span><span>Git</span><span>MATLAB</span><span>Simulink</span><span>Proteus</span><span>Multisim</span><span>Xilinx ISE</span><span>GX Works2</span><span>GT Designer3</span><span>Python</span><span>C++</span><span>Java</span><span>SQL</span><span>Git</span></div></div>
+
+<section id="projects">
+<h2 class="t">Projects</h2>
+<article class="proj feat"><div class="yr">2026</div><div>
+<h3>Automatic Power Factor Control System</h3>
+<p>An APFC system that watches power factor through voltage and current sensing and switches capacitor banks through relays to hold the target. A microcontroller handles real-time monitoring and correction, cutting reactive power losses and electricity penalties.</p>
+<div class="tags"><span>Microcontroller</span><span>Relay control</span><span>Capacitor banks</span><span>Power systems</span></div></div></article>
+<article class="proj"><div class="yr">2025</div><div>
+<h3>Crop Cultivation Management System</h3>
+<p>A smart agriculture platform for planning and tracking crops. Farmers manage cultivation stages, fertilizer and irrigation, resource use and yield, with analytics and a central database replacing manual record-keeping.</p>
+<div class="tags"><span>Database</span><span>Analytics</span><span>Scheduling</span></div></div></article>
+<article class="proj"><div class="yr">2025</div><div>
+<h3>College Event Management System</h3>
+<p>A web platform where students browse events, register online and follow their participation history. Organizers create events, track registrations and generate attendance reports from an admin dashboard, behind secure login.</p>
+<div class="tags"><span>Web app</span><span>Authentication</span><span>Admin dashboard</span></div></div></article>
+</section>
+
+<section id="skills">
+<h2 class="t">Skills</h2>
+<dl>
+<div class="row"><dt>Languages</dt><dd>C++ (beginner), Python (beginner), Java</dd></div>
+<div class="row"><dt>Simulation</dt><dd>MATLAB, Multisim, Proteus, Xilinx ISE, Tinkercad</dd></div>
+<div class="row"><dt>Automation</dt><dd>GX Works2, GT Designer3</dd></div>
+<div class="row"><dt>Core concepts</dt><dd>Circuit analysis, digital electronics, measurements and instrumentation</dd></div>
+<div class="row"><dt>Tools</dt><dd>VS Code, Canva, PowerPoint, Git, GitHub</dd></div>
+</dl>
+</section>
+
+<section id="learning">
+<div class="two">
+<div><h2 class="t">Certifications</h2><ul>
+<li>Complete Python Programming Bootcamp <small>Udemy</small></li>
+<li>Data Structures and Algorithms <small>Udemy</small></li>
+<li>SQL <small>Udemy</small></li>
+<li>MATLAB Onramp, Simulink Onramp <small>MATLAB Academy</small></li>
+<li>Design Thinking <small>NPTEL</small></li>
+<li>Introduction to Internet of Things <small>NPTEL</small></li></ul></div>
+<div><h2 class="t">Practice</h2><ul>
+<li>SkillRack <small>350+ problems solved</small></li>
+<li>LeetCode <small>50+ problems solved</small></li>
+<li>HackerRank <small>Problem Solving, Python, SQL, C badges</small></li>
+<li>Ideathon, SECE <small>Final round</small></li></ul></div>
+</div>
+</section>
+
+<section id="contact">
+<h2 class="t">Contact</h2>
+<div class="contact"><a href="mailto:sukesh.p2024eee@sece.ac.in">sukesh.p2024eee@sece.ac.in</a></div>
+<div class="btns" style="margin-top:26px"><button class="btn main" id="cp" type="button">Copy email</button><a class="btn" href="tel:+919159177411">Call me</a></div>
+<p style="color:var(--muted);margin-top:18px">Phone: <a href="tel:+919159177411">+91 91591 77411</a></p>
+</section>
+</main>
+<footer>Sukesh P, B.E. Electrical and Electronics Engineering, 2024–2028</footer>
+</div>
+
+<script>
+(function(){
+var cv=document.getElementById('c'),ctx=cv.getContext('2d'),s=document.getElementById('s');
+var steps=[60,46,32,18,6],cur=60,t=0;
+var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+function col(n){return getComputedStyle(document.documentElement).getPropertyValue(n).trim()}
+function size(){var r=window.devicePixelRatio||1,w=cv.clientWidth,h=cv.clientHeight;cv.width=w*r;cv.height=h*r;ctx.setTransform(r,0,0,r,0,0)}
+function draw(){
+ var w=cv.clientWidth,h=cv.clientHeight,m=h/2;ctx.clearRect(0,0,w,h);
+ ctx.strokeStyle=col('--line');ctx.lineWidth=1;ctx.beginPath();ctx.moveTo(0,m);ctx.lineTo(w,m);ctx.stroke();
+ var target=steps[+s.value];cur+=(target-cur)*0.12;
+ var ph=cur*Math.PI/180;
+ [['--volt',0],['--amp',ph]].forEach(function(a){
+  ctx.strokeStyle=col(a[0]);ctx.lineWidth=3;ctx.lineJoin='round';ctx.beginPath();
+  for(var x=0;x<=w;x+=2){var y=m-Math.sin(x/w*Math.PI*4-t-a[1])*(h*0.38);x?ctx.lineTo(x,y):ctx.moveTo(x,y)}
+  ctx.stroke()});
+ document.getElementById('pf').textContent=Math.cos(ph).toFixed(2);
+ document.getElementById('ph').textContent=Math.round(cur)+'°';
+ if(!reduce)t+=0.035;
+ requestAnimationFrame(draw)}
+s.addEventListener('input',function(){document.getElementById('sv').textContent=s.value});
+window.addEventListener('resize',size);size();draw();
+})();
+</script>
+<script>
+(function(){
+var b=document.getElementById('bg'),x=b.getContext('2d'),mx=.5,my=.5,t=0;
+var rm=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+function col(n){return getComputedStyle(document.documentElement).getPropertyValue(n).trim()}
+function rs(){var r=window.devicePixelRatio||1;b.width=innerWidth*r;b.height=innerHeight*r;x.setTransform(r,0,0,r,0,0)}
+addEventListener('resize',rs);rs();
+addEventListener('pointermove',function(e){mx=e.clientX/innerWidth;my=e.clientY/innerHeight});
+function f(){var w=innerWidth,h=innerHeight,c=['--volt','--amp','--muted'];x.clearRect(0,0,w,h);
+ for(var k=0;k<3;k++){x.strokeStyle=col(c[k]);x.lineWidth=2;x.beginPath();
+  for(var i=0;i<=w;i+=4){var y=h*.62+Math.sin(i/w*(5+mx*7)-t-k*2.094)*(40+my*110);i?x.lineTo(i,y):x.moveTo(i,y)}
+  x.stroke()}
+ if(!rm)t+=.02;requestAnimationFrame(f)}
+f();
+var bar=document.getElementById('bar');
+addEventListener('scroll',function(){bar.style.width=(scrollY/(document.documentElement.scrollHeight-innerHeight)*100)+'%'},{passive:true});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;io.unobserve(e.target);
+ var el=e.target,n=+el.dataset.n,p=el.dataset.p||'',s=performance.now();
+ (function step(now){var q=Math.min(1,(now-s)/1400),v=Math.round(n*(1-Math.pow(1-q,3)));el.textContent=(rm?n:v)+(q>=1||rm?p:'');if(q<1)requestAnimationFrame(step)})(s)})},{threshold:.5});
+document.querySelectorAll('[data-n]').forEach(function(e){io.observe(e)});
+})();
+</script>
+<script>
+(function(){
+var r=document.documentElement,mq=window.matchMedia('(prefers-color-scheme: dark)');
+document.getElementById('tg').addEventListener('click',function(){
+ var dark=r.getAttribute('data-theme')?r.getAttribute('data-theme')==='dark':mq.matches;
+ r.setAttribute('data-theme',dark?'light':'dark')});
+var cp=document.getElementById('cp');
+cp.addEventListener('click',function(){
+ var done=function(m){cp.textContent=m;setTimeout(function(){cp.textContent='Copy email'},1800)};
+ try{navigator.clipboard.writeText('sukesh.p2024eee@sece.ac.in').then(function(){done('Copied')},function(){done('Select it above')})}catch(e){done('Select it above')}});
+var links=document.querySelectorAll('nav a');
+var so=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){links.forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id)})}})},{rootMargin:'-45% 0px -50% 0px'});
+document.querySelectorAll('section[id]').forEach(function(s){so.observe(s)});
+})();
+</script>
+</body>
+</html>
